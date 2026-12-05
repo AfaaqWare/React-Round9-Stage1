@@ -9,6 +9,9 @@ export default function page() {
       <div className="bg-green-800 p-5 text-2xl text-center text-black">
         mahmoud 
       </div>
+        <div className="bg-amber-500 p-5 text-2xl text-center text-black">
+        herosection 
+      </div>
     </>
   );
 }
