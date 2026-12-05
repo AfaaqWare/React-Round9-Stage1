@@ -1,3 +1,4 @@
+
 import React from "react";
 
 export default function page() {
@@ -6,8 +7,13 @@ export default function page() {
       <div className="bg-green-800 p-5 text-2xl text-center text-black">
         omar
       </div>
+
       <div className="bg-gray-600 p-5 text-2xl text-center text-black">
         Abdelrahman El Sharabasy
+      </div>
+
+      <div className="bg-pink-300 p-5 text-2xl text-center text-black">
+        Fatma Saeed
       </div>
     </>
   );
