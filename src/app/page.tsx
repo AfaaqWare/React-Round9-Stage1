@@ -12,6 +12,9 @@ export default function page() {
         <div className="bg-amber-500 p-5 text-2xl text-center text-black">
         herosection 
       </div>
+       <div className="bg-red-400 p-5 text-2xl text-center text-black">
+        eslam 
+      </div>
     </>
   );
 }
