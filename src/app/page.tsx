@@ -9,6 +9,9 @@ export default function page() {
       <div className="bg-yellow-500 p-5 text-2xl text-center text-black">
         Mahmoud Khaled
       </div>
+      <div className="bg-green-800 p-5 text-2xl text-center text-black">
+        joudi-brijawi
+      </div>
 
       <div className="bg-green-800 p-5 text-2xl text-center text-black">
         Radwan
@@ -19,6 +22,9 @@ export default function page() {
 
       <div className="bg-green-800 p-5 text-2xl text-center text-black">
         Ahmed Ebrahim
+      </div>
+      <div className="bg-green-800 p-5 text-2xl text-center text-black">
+        joudi brijawi
       </div>
     </>
   );
