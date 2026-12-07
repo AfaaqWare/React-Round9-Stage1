@@ -20,6 +20,9 @@ export default function page() {
       <div className="bg-green-800 p-5 text-2xl text-center text-black">
         Ahmed Ebrahim
       </div>
+      <div className="bg-blue-400 p-5 text-2xl text-center text-black rounded-xl ">
+        Mohamed Maher
+      </div>
     </>
   );
 }
