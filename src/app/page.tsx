@@ -1,7 +1,23 @@
-import React from 'react'
+import React from "react";
 
 export default function page() {
   return (
-    <div>page</div>
-  )
+    <>
+      <div className="bg-blue-500 p-5 text-center text-white text-3xl">
+        navbar
+      </div>
+      <div className="bg-gray-600 p-5 my-5 text-center text-white text-4xl">
+        Hero Section
+      </div>
+      <div className="bg-red-600 p-5 my-5 text-center text-white text-4xl">
+        about Section
+      </div>
+      <div className="bg-purple-600 p-5 mb-5 text-center text-white text-4xl">
+        Blog Section
+      </div>
+      <div className="bg-green-400 p-5 my-5 text-center text-white text-4xl">
+        gallery
+      </div>
+    </>
+  );
 }
