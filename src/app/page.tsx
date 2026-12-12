@@ -9,6 +9,10 @@ export default function page() {
       <div className="bg-blue-700 p-5 my-5 text-center text-white text-4xl">
         Hero Section
       </div>
+
+      <div className="bg-violet-700 p-5 my-5 text-center text-white text-3xl">
+        Main section
+      </div>
       <div className="bg-yellow-600 p-5 my-5 text-center text-white text-4xl">
         about Section
       </div>
