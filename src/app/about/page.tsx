@@ -6,6 +6,9 @@ export default function page() {
       <div className="bg-amber-700 p-5 text-center text-white text-3xl">
         testmoional
       </div>
+      <div className="bg-yellow-700 p-5 text-center text-white text-3xl">
+        FAQ
+      </div>
     </>
   );
 }
