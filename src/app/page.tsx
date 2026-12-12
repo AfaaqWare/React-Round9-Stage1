@@ -6,6 +6,10 @@ export default function page() {
       <div className="bg-blue-500 p-5 text-center text-white text-3xl">
         navbar
       </div>
+      <div className="bg-gray-600 p-5 my-5 text-center text-white text-4xl">
+        Hero Section
+      </div>
+      
     </>
   );
 }
