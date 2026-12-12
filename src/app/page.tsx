@@ -3,7 +3,7 @@ import React from "react";
 export default function page() {
   return (
     <>
-      <div className="bg-blue-500 p-5 text-center text-white text-3xl">
+      <div className="bg-blue-700 p-5 text-center text-white text-3xl">
         navbar
       </div>
       <div className="bg-gray-600 p-5 my-5 text-center text-white text-4xl">
@@ -15,7 +15,7 @@ export default function page() {
       <div className="bg-purple-600 p-5 mb-5 text-center text-white text-4xl">
         Blog Section
       </div>
-      <div className="bg-green-400 p-5 my-5 text-center text-white text-4xl">
+      <div className="bg-blue-700 p-5 my-5 text-center text-white text-4xl">
         gallery
       </div>
     </>
