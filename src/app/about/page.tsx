@@ -15,6 +15,10 @@ export default function page() {
         aside
       </div>
 
+      <div className="bg-pink-500 p-5 text-center text-white text-3xl">
+        contact
+      </div>
+
       <div className="bg-green-700 p-5 mt-5px text-center text-white text-3xl fixed bottom-0 w-full">
         Footer
       </div>
