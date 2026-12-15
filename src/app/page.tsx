@@ -22,6 +22,9 @@ export default function page() {
       <div className="bg-blue-700 p-5 my-5 text-center text-white text-4xl">
         gallery
       </div>
+      <div className="bg-gray-600 p-5 my-5 text-center text-white text-4xl rounded-2xl m-1.5 ">
+        Team Section
+      </div>
     </>
   );
 }
