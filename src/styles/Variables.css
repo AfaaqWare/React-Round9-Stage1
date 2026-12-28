@@ -6,9 +6,9 @@
   /* Light Variant */
   :root {
     /* Brand Colors */
-    --color-primary: #00b7c1;
+    --color-primary: #6846e9;
     --color-primary-200: #dbf8fa;
-    --color-primary-300: #31d3dc;
+    --color-primary-300: #6846e9;
     --color-secondary-200: #feedda;
 
     /* UI Backgrounds */
@@ -19,12 +19,13 @@
     --color-text: #1e1f24;
     --color-text-alt: #62636c;
     --color-text-white: #ffffff;
-    --color-text-main: #00b7c1;
+    --color-text-main: #6846e9;
 
     /* Borders */
     --border-width-sm: 1px;
     --border-width-md: 2px;
     --border-color: #e5e7eb;
+    --border-color-main: #6846e9;
     --border-color-alt: #d1d5db;
     --border-color-muted: var(--color-primary-200);
     --border-color-focus: var(--color-primary-600);

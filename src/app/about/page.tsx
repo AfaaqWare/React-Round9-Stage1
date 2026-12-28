@@ -1,9 +1,9 @@
 import React from "react";
-
+import PublicLayout from "@/components/Layouts/PublicLayout";
 export default function page() {
   return (
-    <>
-      <div className="bg-amber-700 p-5 text-center text-white text-3xl">
+    <PublicLayout>
+      <div className="bg-amber-700 p-5 text-center  text-white text-3xl">
         testmoional
       </div>
 
@@ -22,6 +22,6 @@ export default function page() {
       <div className="bg-green-700 p-5 mt-5px text-center text-white text-3xl fixed bottom-0 w-full">
         Footer
       </div>
-    </>
+    </PublicLayout>
   );
 }

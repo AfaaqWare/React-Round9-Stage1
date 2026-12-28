@@ -16,22 +16,22 @@
     background-color: var(--color-bg);
     scroll-behavior: smooth;
   }
+  .ds-container {
+    width: 100%;
+    margin-inline: auto;
+    padding-inline: 16px;
+    max-width: 1300px;
+  }
+
+  @media (min-width: 1024px) {
+    .ds-container {
+      width: 100%;
+    }
+  }
 }
 /* -------------------------------------------------- */
 /* Layout                                              */
 /* -------------------------------------------------- */
-.ds-container {
-  width: 100%;
-  margin-inline: auto;
-  padding-inline: 16px;
-  max-width: 1400px;
-}
-
-@media (min-width: 1024px) {
-  .ds-container {
-    width: 100%;
-  }
-}
 
 /* -------------------------------------------------- */
 /* Design System Utilities                             */
@@ -43,6 +43,9 @@
   }
   .ds-bg-alt {
     background-color: var(--color-bg-alt);
+  }
+  .ds-bg-primary-200 {
+    background-color: var(--color-primary-200);
   }
   .ds-bg {
     background-color: var(--color-bg);
@@ -66,13 +69,13 @@
   .ds-border-sm {
     border-width: var(--border-width-sm);
     border-style: solid;
-    border-color: var(--border-color);
+    border-color: var(--border-color-main);
   }
 
   .ds-border-md {
     border-width: var(--border-width-md);
     border-style: solid;
-    border-color: var(--border-color-alt);
+    border-color: var(--border-color);
   }
 
   .ds-border-muted {
