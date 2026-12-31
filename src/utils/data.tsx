@@ -1,4 +1,4 @@
-import { img1, img2, img3 } from "@/assets/Images/Images";
+import { img1, img2, img3, img4 } from "@/assets/Images/Images";
 export const DataCards = [
   {
     id: 1,
@@ -20,5 +20,13 @@ export const DataCards = [
     title: "Michael Chen",
     text2:
       "Michael oversees all technology initiatives and ensures our platform stays innovative.",
-  },
+  }
+  ,
+  {
+    id: 4,
+    img: img4,
+    title: "Vicky Hladynets",
+    text2:
+      "Vicky drives our engineering efforts, focusing on scalability and performance.",
+  }
 ];
