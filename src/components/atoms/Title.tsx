@@ -3,7 +3,7 @@ import { cn } from "@/lib/cn";
 
 interface Props {
   size?: "sm" | "md" | "lg" | "xl";
-  variant?: "primary" | "secondary";
+  variant?: "primary" | "secondary" | "white";
   weight?: "regular" | "semibold" | "bold";
   children: React.ReactNode;
   className?: string;
@@ -17,6 +17,7 @@ export default function Title({
   const variants = {
     primary: "ds-text",
     secondary: "ds-text-main",
+    white: "ds-text-white ",
   };
   const sizes = {
     sm: "text-base",

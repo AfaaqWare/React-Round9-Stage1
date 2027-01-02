@@ -1,4 +1,5 @@
 import PublicLayout from "@/components/Layouts/PublicLayout";
+import AboutSection from "@/components/Organisms/AboutSection";
 import Herosection from "@/components/Organisms/Herosection";
 import Card from "@/components/molecules/Card";
 import { DataCards } from "@/utils/data";
@@ -16,6 +17,7 @@ export default function page() {
           />
         ))}
       </div>
+      <AboutSection />
     </PublicLayout>
   );
 }
